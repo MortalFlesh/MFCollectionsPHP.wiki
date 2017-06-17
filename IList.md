@@ -25,7 +25,7 @@ interface IList extends ICollection
 
 | Type | Callback |
 |------|----------|
-| type **Each**     | (`mixed` $value, `mixed` $index): `void`  |
-| type **Mapper**   | (`mixed` $value, `mixed` $index): `mixed` |
-| type **Filter**   | (`mixed` $value, `mixed` $index): `bool`  |
-| type **Reducer**  | (`mixed` $total, `mixed` $value, `mixed` $index, `IList` $collection): `mixed` |
+| **Each**     | (`mixed` $value, `mixed` $index): `void`  |
+| **Mapper**   | (`mixed` $value, `mixed` $index): `mixed` |
+| **Filter**   | (`mixed` $value, `mixed` $index): `bool`  |
+| **Reducer**  | (`mixed` $total, `mixed` $value, `mixed` $index, `IList` $collection): `mixed` |
