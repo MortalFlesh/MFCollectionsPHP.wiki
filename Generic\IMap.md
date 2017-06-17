@@ -9,7 +9,7 @@ interface IMap extends ICollection, \ArrayAccess
 | public function **contains**(`T` $value): `bool` |
 | public function **clear**(): `void` |
 | public function **isEmpty**(): `bool` |
-| public function **toArray**(): `array` |
+| public function **toArray**(): `array<K, T>` |
 | public function **each**(`callable<Each>` $callback): `void` |
 | public function **map**(`callable<Mapper>` $callback, `string` $mappedMapValueType): `Generic\IMap<K, M>` |
 | public function **filter**(`callable<Filter>` $callback): `Generic\IMap<T>` |
