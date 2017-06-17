@@ -4,6 +4,7 @@ interface ICollection
 
 | Methods |
 |---------|
+| **ICollection** |
 | public static function **of**(`array` $array): `ICollection` |
 | public function **contains**(`mixed` $value): `bool` |
 | public function **clear**(): `void` |
