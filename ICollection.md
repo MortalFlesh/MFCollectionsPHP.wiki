@@ -1,3 +1,6 @@
+ICollection
+===========
+
 | Methods |
 |---------|
 | public static function **of**(`array` $array): `ICollection` |
@@ -12,7 +15,7 @@
 
 | Type | Callback |
 |------|----------|
-| type **Each** | (**value**: mixed, **index**: mixed): void |
-| type **Mapper**       | (**value**: mixed, **index**: mixed): mixed |
-| type **Filter**       | (**value**: mixed, **index**: mixed): bool |
-| type **Reducer**      | (**total**: mixed, **value**: mixed, **index**: mixed, **collection**: CollectionInterface): mixed |
+| type **Each**     | (`mixed` $value, `mixed` $index): `void`  |
+| type **Mapper**   | (`mixed` $value, `mixed` $index): `mixed` |
+| type **Filter**   | (`mixed` $value, `mixed` $index): `bool`  |
+| type **Reducer**  | (`mixed` $total, `mixed` $value, `mixed` $index, `CollectionInterface` $collection): `mixed` |
