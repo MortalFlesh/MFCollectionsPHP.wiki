@@ -7,7 +7,7 @@ interface IList extends \MF\Collection\IList, ICollection
 | **ICollection** |
 | public static function **of**(`array` $array): `Immutable\IList` |
 | public function **contains**(`mixed` $value): `bool` |
-| public function **clear**(): `void` |
+| public function **clear**(): `Immutable\IList` |
 | public function **isEmpty**(): `bool` |
 | public function **toArray**(): `array` |
 | public function **each**(`callable<Each>` $callback): `void` |
