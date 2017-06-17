@@ -28,6 +28,6 @@ interface IMap extends ICollection, \ArrayAccess
 | Type | Callback |
 |------|----------|
 | **Each**     | (`T` $value, `K` $index): `void` |
-| **Mapper**   | (`T` $value, `K` $index): `M`    |
-| **Filter**   | (`T` $value, `K` $index): `bool` |
+| **Mapper**   | (`K` $key, `T` $value): `M` |
+| **Filter**   | (`K` $key, `T` $value): `bool`  |
 | **Reducer**  | (`T` $total, `T` $value, `K` $index, `Generic\IMap<K, T>` $collection): `T` |
