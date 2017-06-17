@@ -16,12 +16,12 @@ interface IMap extends ICollection, \ArrayAccess
 | public function **reduce**(`callable<Reducer>` $reducer, `mixed` $initialValue = _null_): `mixed` |
 | **IMap** |
 | public function **containsKey**(`mixed` $key): `bool` |
-| public function **find**(`mixed` $value): `mixed OR false` |
+| public function **find**(`mixed` $value): `mixed\|false` |
 | public function **get**(`mixed` $key): `mixed` |
 | public function **set**(`mixed` $key, `mixed` $value): `void` |
 | public function **remove**(`mixed` $key): `void` |
 | public function **keys**(): `IList` |
-| public function **values**(`):` `IList` |
+| public function **values**(): `IList` |
 
 | Type | Callback |
 |------|----------|
