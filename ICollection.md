@@ -1,6 +1,3 @@
-ICollection
-===========
-
 | Methods |
 |---------|
 | public static function **of**(`array` $array): `ICollection` |
