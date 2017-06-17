@@ -12,7 +12,7 @@ interface ICollection
 | public function **each**(`callable<Each>` $callback): `void` |
 | public function **map**(`callable<Mapper>` $callback): `ICollection` |
 | public function **filter**(`callable<Filter>` $callback): `ICollection` |
-| public function **reduce**(`callable<Reducer>` $reducer, `mixed` $initialValue = null): `mixed` |
+| public function **reduce**(`callable<Reducer>` $reducer, `mixed` $initialValue = _null_): `mixed` |
 
 | Type | Callback |
 |------|----------|
