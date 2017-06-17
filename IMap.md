@@ -26,6 +26,6 @@ interface IMap extends ICollection, \ArrayAccess
 | Type | Callback |
 |------|----------|
 | **Each**     | (`mixed` $value, `mixed` $index): `void`  |
-| **Mapper**   | (`mixed` $value, `mixed` $index): `mixed` |
-| **Filter**   | (`mixed` $value, `mixed` $index): `bool`  |
+| **Mapper**   | (`mixed` $key, `mixed` $value): `mixed` |
+| **Filter**   | (`mixed` $key, `mixed` $value): `bool`  |
 | **Reducer**  | (`mixed` $total, `mixed` $value, `mixed` $index, `IMap` $collection): `mixed` |
