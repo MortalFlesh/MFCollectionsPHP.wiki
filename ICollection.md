@@ -1,3 +1,7 @@
+```php
+interface ICollection
+```
+
 | Methods |
 |---------|
 | public static function **of**(`array` $array): `ICollection` |
@@ -15,4 +19,4 @@
 | type **Each**     | (`mixed` $value, `mixed` $index): `void`  |
 | type **Mapper**   | (`mixed` $value, `mixed` $index): `mixed` |
 | type **Filter**   | (`mixed` $value, `mixed` $index): `bool`  |
-| type **Reducer**  | (`mixed` $total, `mixed` $value, `mixed` $index, `CollectionInterface` $collection): `mixed` |
+| type **Reducer**  | (`mixed` $total, `mixed` $value, `mixed` $index, `ICollection` $collection): `mixed` |
