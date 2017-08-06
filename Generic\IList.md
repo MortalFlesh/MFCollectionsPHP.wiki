@@ -13,7 +13,7 @@ interface IList extends \MF\Collection\IList
 | public function **each**(`callable<Each>` $callback): `void` |
 | public function **map**(`callable<Mapper>` $callback, `string` $mappedListValueType): `Generic\IList<M>` |
 | public function **filter**(`callable<Filter>` $callback): `Generic\IList<T>` |
-| public function **reduce**(`callable<Reducer>` $reducer, `T` $initialValue = _null_): `T` |
+| public function **reduce**(`callable<Reducer>` $reducer, `R\|T` $initialValue = _null_): `R\|T` |
 | **IList** |
 | public function **add**(`T` $value): `void` |
 | public function **unshift**(`T` $value): `void` |
@@ -30,4 +30,4 @@ interface IList extends \MF\Collection\IList
 | **Each**     | (`T` $value, `int` $index): `void`  |
 | **Mapper**   | (`T` $value, `int` $index): `T` |
 | **Filter**   | (`T` $value, `int` $index): `bool`  |
-| **Reducer**  | (`T` $total, `T` $value, `int` $index, `Generic\IList<T>` $collection): `T` |
+| **Reducer**  | (`R\|T` $total, `T` $value, `int` $index, `Generic\IList<T>` $collection): `R\|T` |
