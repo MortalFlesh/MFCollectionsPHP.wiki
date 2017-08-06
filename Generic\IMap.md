@@ -13,7 +13,7 @@ interface IMap extends ICollection, \ArrayAccess
 | public function **each**(`callable<Each>` $callback): `void` |
 | public function **map**(`callable<Mapper>` $callback, `string` $mappedMapValueType): `Generic\IMap<K, M>` |
 | public function **filter**(`callable<Filter>` $callback): `Generic\IMap<T>` |
-| public function **reduce**(`callable<Reducer>` $reducer, `T` $initialValue = _null_): `T` |
+| public function **reduce**(`callable<Reducer>` $reducer, `R\|T` $initialValue = _null_): `R\|T` |
 | **IMap** |
 | public function **containsKey**(`K` $key): `bool` |
 | public function **find**(`T` $value): `K\|false` |
@@ -30,4 +30,4 @@ interface IMap extends ICollection, \ArrayAccess
 | **Each**     | (`T` $value, `K` $index): `void` |
 | **Mapper**   | (`K` $key, `T` $value): `M` |
 | **Filter**   | (`K` $key, `T` $value): `bool`  |
-| **Reducer**  | (`T` $total, `T` $value, `K` $index, `Generic\IMap<K, T>` $collection): `T` |
+| **Reducer**  | (`R\|T` $total, `T` $value, `K` $index, `Generic\IMap<K, T>` $collection): `R\|T` |
